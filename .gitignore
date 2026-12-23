@@ -1,0 +1,8 @@
+my-profile.md
+*.pdf
+*.docx
+*.tex
+*.xlsx
+tracker*.csv
+!job-search-copilot/assets/tracker.csv
+.DS_Store
